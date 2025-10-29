@@ -97,12 +97,21 @@ export const LocksmithFooter = () => {
               Serving Hollywood, FL and surrounding areas including:
             </p>
             <ul className="space-y-1 text-sm text-white/70">
-              <li>Hollywood Beach</li>
-              <li>Hollywood Hills</li>
-              <li>Downtown Hollywood</li>
-              <li>West Hollywood</li>
-              <li>Hallandale Beach</li>
-              <li>Pembroke Pines</li>
+              <li>Hallandale Beach, FL</li>
+              <li>Dania Beach, FL</li>
+              <li>Aventura, FL</li>
+              <li>Ives Estates, FL</li>
+              <li>Ojus, FL</li>
+              <li>North Miami Beach, FL</li>
+              <li>Norland, FL</li>
+              <li>Lake Lucerne, FL</li>
+              <li>Scott Lake, FL</li>
+              <li>Golden Glades, FL</li>
+              <li>Fort Lauderdale, FL</li>
+              <li>Carol City, FL</li>
+              <li>Davie, FL</li>
+              <li>Cooper City, FL</li>
+              <li>North Miami, FL</li>
             </ul>
           </div>
         </div>
