@@ -22,7 +22,7 @@ export const LocksmithNavbar = () => {
             {/* Logo */}
             <Link to="/" className="flex items-center">
               <span className="text-xl lg:text-2xl font-bold text-primary">
-                Hollywood Locks
+                Hollywood Locks & Unlock Service
               </span>
             </Link>
 
